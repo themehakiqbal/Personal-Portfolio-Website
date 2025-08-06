@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo-area">
+       <div class="mi-logo">
+      <svg width="50" height="50" viewBox="0 0 60 60" fill="none">
+        <circle cx="30" cy="30" r="28" stroke="#cde3ff" stroke-width="4" fill="white"/>
+        <text x="50%" y="55%" text-anchor="middle" fill="#002244" font-size="22px" font-family="Poppins, sansareif" font-weight="bold">MI</text>
+       </svg>
+       </div>
+       <div class="logo-text">Mehak Iqbal Portfolio</div>
+    </div>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobby</a></li>
+        <li><a href="#contact">Contact</a></li>      
+      </ul>
+    </nav>
+</header>
+
+<section id="home" class="home">
+  <div class="home-content">
+    <h1>Hello, I'm Mehak </h1>
+    <h2>Computer Science Student | Web Developer  | Lifelong Learner</h2>
+    <p>Bringing digital ideas to life with clean code and creative design.</p>
+    <a href="#about" class="btn">Explore More</a>
+  </div>
+</section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+       <div class="about-container"> 
+        <div class="about-image">
+            <img src="profile.png" alt="Profile Icon">
+        </div>
+        <div class="about-text">
+           <p>Hello! I'm Mehak Iqbal, a passionate and curious Computer Science student with a strong interest in web development and design. I enjoy turning ideas into visually appealing and user-friendly websites using HTML, CSS, and JavaScript. I'm always eager to learn new technologies and take on creative challenges that help me grow as a developer. Whether it's building small projects or exploring new tools, I love the process of bringing digital ideas to life.</p>
+        </div>
+       </div>  
+    </section>
+
+<section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"> HTML</div>
+      <div class="skill-card"> CSS</div>
+      <div class="skill-card"> JavaScript</div>
+      <div class="skill-card"> Canva</div>
+      <div class="skill-card"> Git & GitHub</div>
+      <div class="skill-card"> React</div>
+      <div class="skill-card"> Bootstrap</div>
+      <div class="skill-card"> C++</div>
+      <div class="skill-card"> Generative AI</div>
+    </div>
+  </section>
+
+  <section id="hobbies" class="hobbies-section">
+   <h2>My Hobbies</h2>
+   <ul class="hobbies-list">
+    <li><i class="fas fa-pen-nib"></i> Canva Designing</li>
+    <li><i class="fas fa-book"></i> Reading Tech Blogs</li>
+ <li><i class="fas fa-search"></i> Topic Research</li>
+    <li><i class="fas fa-lightbulb"></i> Learning New Technologies</li>
+   <li><i class="fas fa-puzzle-piece"></i> Playing Puzzle </li>
+    <li><i class="fas fa-tools"></i> Building Mini Projects</li>
+    
+
+  </ul>
+</section>
+  <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out. I'd love to hear from you!</p>
+     <form id="contactForm">
+    <div class="form-group">
+      <input type="text" id="name" placeholder="Your Name" required />
+    </div>
+    <div class="form-group">
+      <input type="email" id="email" placeholder="Your Email" required />
+    </div>
+    <div class="form-group">
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+    </div>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#hobby">Hobby</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-socials">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+  </div>
+  <p class="footer-bottom">© 2025 Mehak Iqbal Portfolio. All rights reserved.</p>
+</footer>
+
+ <button id="scrollToTopBtn" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
